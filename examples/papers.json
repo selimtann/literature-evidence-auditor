@@ -1,0 +1,5 @@
+[
+  {"title":"SYNTHETIC EXAMPLE — Robot planning", "doi":"10.1234/demo", "year":2025, "abstract":"Synthetic metadata for testing, not a real publication."},
+  {"title":"SYNTHETIC EXAMPLE: Robot planning", "doi":"https://doi.org/10.1234/DEMO", "year":2025},
+  {"title":"SYNTHETIC EXAMPLE — Missing metadata"}
+]
